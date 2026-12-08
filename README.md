@@ -39,17 +39,17 @@
 
 ## Поддерживаемое железо
 
-Устройство 			Hardware ID 
+Устройство 			   Hardware ID 
 
-Yamaha YMF724F		PCI\VEN_1073&DEV_000D
-Yamaha YMF744		PCI\VEN_1073&DEV_0010
-Yamaha YMF740A 		PCI\VEN_1073&DEV_000A
-Yamaha YMF740C 		PCI\VEN_1073&DEV_000C
-Yamaha YMF724E 		PCI\VEN_1073&DEV_0004
-Yamaha YMF724 		PCI\VEN_1073&DEV_0005
-Yamaha YMF724 		PCI\VEN_1073&DEV_0006
-Yamaha YMF724 		PCI\VEN_1073&DEV_0008
-Yamaha YMF754 		PCI\VEN_1073&DEV_0012
+Yamaha YMF724F		 PCI\VEN_1073&DEV_000D
+Yamaha YMF744		   PCI\VEN_1073&DEV_0010
+Yamaha YMF740A 		 PCI\VEN_1073&DEV_000A
+Yamaha YMF740C 		 PCI\VEN_1073&DEV_000C
+Yamaha YMF724E 		 PCI\VEN_1073&DEV_0004
+Yamaha YMF724 		 PCI\VEN_1073&DEV_0005
+Yamaha YMF724 		 PCI\VEN_1073&DEV_0006
+Yamaha YMF724 		 PCI\VEN_1073&DEV_0008
+Yamaha YMF754 		 PCI\VEN_1073&DEV_0012
 
 Проверьте ID своей карты: Диспетчер устройств → Свойства → Сведения → ИД оборудования.
 Если он отличается, драйвер не установится.
@@ -68,7 +68,7 @@ bcdedit /set testsigning on
 
 Перезагрузите компьютер. В правом нижнем углу рабочего стола появится надпись «Тестовый режим».
 Если `bcdedit` пишет об ошибке, а у вас включён Secure Boot или UEFI, сначала отключите проверку подписи в настройках платформы. На Windows 7 это обычно не нужно.
-Для Windows XPx64 естовый режим не нужен.
+Для Windows XPx64 тестовый режим не нужен.
 
 **2. Установить драйвер**
 
